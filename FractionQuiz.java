@@ -16,9 +16,14 @@ public class FractionQuiz {
             String op = List[(int)(Math.random() * 4)];
             Fraction1 ans;
 
-            if(op.equals("+")) ans = Fraction1.add(a,b);
-            else if(op.equals("-")) ans = Fraction1.sub(a,b);
-            else if(op.equals("*")) ans = Fraction1.mult(a,b);
+            if(op.equals("+")) 
+            ans = Fraction1.add(a,b);
+            }else {
+            if(op.equals("-")) 
+            ans = Fraction1.sub(a,b);
+            }else {
+            if(op.equals("*")) 
+            ans = Fraction1.mult(a,b);
             else ans = Fraction1.div(a,b);
 
             System.out.print(a + " " + op + " " + b + " = ");
