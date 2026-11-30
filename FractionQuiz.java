@@ -1,9 +1,7 @@
 import java.util.Scanner;
 
-public class FractionQuiz
-{
-    public static void main(String[] args)
-    {
+public class FractionQuiz {
+    public static void main(String[] args) {
         Scanner in = new Scanner(System.in);
         String[] List = {"+", "-", "*", "/"};
         int correct = 0;
