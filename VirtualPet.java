@@ -1,4 +1,4 @@
-public class VirtualPet() {
+public class VirtualPet {
 
 private String name; 
 private int hunger; 
@@ -19,10 +19,10 @@ happiness = happy;
 public String getName() {
 	return name; 
 }
-public String getHunger() {
+public int getHunger() {
 	return hunger; 
 }
-public String getHappiness() {
+public int getHappiness() {
 	return happiness; 
 }
 public void feed() {
@@ -45,9 +45,10 @@ public void play() {
 public boolean isHappy() {
 return happiness >= 7 && hunger <= 4; 
 }
-
-
-	
+public String toString () {
+return name + "(hunger " + hunger + ", happiness " + happiness + ")"; 
+}
+}
 
 
 
