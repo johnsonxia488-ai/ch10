@@ -11,7 +11,13 @@ public elevator(int topFloor) {
 }
 
 getCurrentFloor() {
+	return currentFloor; 
 }
 getFloorsTravelled() {
+	return floorsTravelled; 
+}
+
+public boolean goTo(int floor) {
+	
 }
 
