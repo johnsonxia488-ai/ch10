@@ -6,10 +6,6 @@ private int seconds;
 
 
 public Duration(int hours, int minutes, int seconds) {
-	hours = 0; 
-	minutes = 90; 
-	seconds = 75; 
-}
-public Duration(int totalSeconds) {
+	int total = hours * 3600 + minutes * 60 + seconds; 
 	
 }
